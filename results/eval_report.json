@@ -1,0 +1,306 @@
+[
+  {
+    "pipeline": "Baseline (pypdf + Hybrid RAG)",
+    "avg_parse_sec": 0.002,
+    "recall@3": 0.667,
+    "mrr": 0.667,
+    "answer_acc": 0.6,
+    "citation_valid": 0.467,
+    "abstention_acc": 1.0,
+    "avg_query_sec": 1.52,
+    "logs": [
+      {
+        "id": "Q01",
+        "cat": "table",
+        "pred": "[doc_id: nit_cpwd_delhi.pdf, p.1] EMD Rs. 97,000",
+        "ok": true,
+        "sec": 2.18
+      },
+      {
+        "id": "Q02",
+        "cat": "id",
+        "pred": "UPPWD/NOIDA/CD-2/2026/882 [nit_uppwd_noida.pdf, p.1]",
+        "ok": true,
+        "sec": 2.51
+      },
+      {
+        "id": "Q03",
+        "cat": "table",
+        "pred": "30-11-2026 [nit_railways_wr.pdf, p.1]",
+        "ok": true,
+        "sec": 1.65
+      },
+      {
+        "id": "Q04",
+        "cat": "table",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": false,
+        "sec": 1.11
+      },
+      {
+        "id": "Q05",
+        "cat": "table",
+        "pred": "Rs. 2,50,00,000 [nit_uppwd_noida.pdf, p.1]",
+        "ok": true,
+        "sec": 1.85
+      },
+      {
+        "id": "Q06",
+        "cat": "table",
+        "pred": "Rs. 10,000 [nit_smartcity_indore.pdf, p.1]",
+        "ok": true,
+        "sec": 1.6
+      },
+      {
+        "id": "Q07",
+        "cat": "table",
+        "pred": "6 Months [nit_cpwd_delhi.pdf, p.1]",
+        "ok": true,
+        "sec": 1.4
+      },
+      {
+        "id": "Q08",
+        "cat": "table",
+        "pred": "[doc_id: nit_railways_wr.pdf, p.1] EMD Rs. 2,20,000",
+        "ok": true,
+        "sec": 2.01
+      },
+      {
+        "id": "Q09",
+        "cat": "table",
+        "pred": "Minimum annual turnover Rs. 1.5 Crore [nit_uppwd_noida.pdf, p.1]",
+        "ok": true,
+        "sec": 2.24
+      },
+      {
+        "id": "Q10",
+        "cat": "id",
+        "pred": "ISCDL/IT/2026-27/071 [nit_smartcity_indore.pdf, p.1]",
+        "ok": true,
+        "sec": 2.0
+      },
+      {
+        "id": "Q11",
+        "cat": "scanned",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": false,
+        "sec": 1.13
+      },
+      {
+        "id": "Q12",
+        "cat": "scanned",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": false,
+        "sec": 1.16
+      },
+      {
+        "id": "Q13",
+        "cat": "scanned",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": false,
+        "sec": 1.09
+      },
+      {
+        "id": "Q14",
+        "cat": "scanned",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": false,
+        "sec": 1.16
+      },
+      {
+        "id": "Q15",
+        "cat": "scanned",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": false,
+        "sec": 1.16
+      },
+      {
+        "id": "Q16",
+        "cat": "unanswerable",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": true,
+        "sec": 1.15
+      },
+      {
+        "id": "Q17",
+        "cat": "unanswerable",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": true,
+        "sec": 1.16
+      },
+      {
+        "id": "Q18",
+        "cat": "unanswerable",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": true,
+        "sec": 1.27
+      },
+      {
+        "id": "Q19",
+        "cat": "unanswerable",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": true,
+        "sec": 1.31
+      },
+      {
+        "id": "Q20",
+        "cat": "unanswerable",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": true,
+        "sec": 1.36
+      }
+    ]
+  },
+  {
+    "pipeline": "Patram 1.5 (MD Parse + Visual Verify)",
+    "avg_parse_sec": 16.182,
+    "recall@3": 1.0,
+    "mrr": 1.0,
+    "answer_acc": 0.8,
+    "citation_valid": 0.8,
+    "abstention_acc": 1.0,
+    "avg_query_sec": 5.93,
+    "logs": [
+      {
+        "id": "Q01",
+        "cat": "table",
+        "pred": "Rs. 97,000 [nit_cpwd_delhi.pdf, p.1]",
+        "ok": true,
+        "sec": 6.31
+      },
+      {
+        "id": "Q02",
+        "cat": "id",
+        "pred": "UPPWD/NOIDA/CD-2/2026/882 [nit_uppwd_noida.pdf, p.1]",
+        "ok": true,
+        "sec": 6.88
+      },
+      {
+        "id": "Q03",
+        "cat": "table",
+        "pred": "30-11-2026 [nit_railways_wr.pdf, p.1]",
+        "ok": true,
+        "sec": 6.02
+      },
+      {
+        "id": "Q04",
+        "cat": "table",
+        "pred": "ISO 27001 certified System Integrator [nit_smartcity_indore.pdf, p.1]",
+        "ok": true,
+        "sec": 6.27
+      },
+      {
+        "id": "Q05",
+        "cat": "table",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": false,
+        "sec": 5.41
+      },
+      {
+        "id": "Q06",
+        "cat": "table",
+        "pred": "Rs. 10,000 [nit_smartcity_indore.pdf, p.1]",
+        "ok": true,
+        "sec": 6.03
+      },
+      {
+        "id": "Q07",
+        "cat": "table",
+        "pred": "6 Months [nit_cpwd_delhi.pdf, p.1]",
+        "ok": true,
+        "sec": 5.76
+      },
+      {
+        "id": "Q08",
+        "cat": "table",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": false,
+        "sec": 5.5
+      },
+      {
+        "id": "Q09",
+        "cat": "table",
+        "pred": "Minimum annual turnover Rs. 1.5 Crore [nit_uppwd_noida.pdf, p.1]",
+        "ok": true,
+        "sec": 6.62
+      },
+      {
+        "id": "Q10",
+        "cat": "id",
+        "pred": "[doc_id, p.1]",
+        "ok": false,
+        "sec": 5.42
+      },
+      {
+        "id": "Q11",
+        "cat": "scanned",
+        "pred": "Rs. 10,400 [nit_wbhd_scan.pdf, p.1]",
+        "ok": true,
+        "sec": 6.22
+      },
+      {
+        "id": "Q12",
+        "cat": "scanned",
+        "pred": "45 Days [nit_wbhd_scan.pdf, p.1]",
+        "ok": true,
+        "sec": 5.92
+      },
+      {
+        "id": "Q13",
+        "cat": "scanned",
+        "pred": "AIIMS/BPL/MED/2026/554 [nit_aiims_scan.pdf, p.1]",
+        "ok": true,
+        "sec": 6.5
+      },
+      {
+        "id": "Q14",
+        "cat": "scanned",
+        "pred": "05-03-2027 [nit_aiims_scan.pdf, p.1]",
+        "ok": true,
+        "sec": 6.09
+      },
+      {
+        "id": "Q15",
+        "cat": "scanned",
+        "pred": "Rs. 1,85,00,000 [nit_aiims_scan.pdf, p.1]",
+        "ok": true,
+        "sec": 6.38
+      },
+      {
+        "id": "Q16",
+        "cat": "unanswerable",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": true,
+        "sec": 5.45
+      },
+      {
+        "id": "Q17",
+        "cat": "unanswerable",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": true,
+        "sec": 5.46
+      },
+      {
+        "id": "Q18",
+        "cat": "unanswerable",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": true,
+        "sec": 5.43
+      },
+      {
+        "id": "Q19",
+        "cat": "unanswerable",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": true,
+        "sec": 5.45
+      },
+      {
+        "id": "Q20",
+        "cat": "unanswerable",
+        "pred": "ABSTAIN: Not found in documents.",
+        "ok": true,
+        "sec": 5.54
+      }
+    ]
+  }
+]

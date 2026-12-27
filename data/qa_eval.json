@@ -1,0 +1,212 @@
+[
+  {
+    "id": "Q01",
+    "cat": "table",
+    "question": "What is the EMD amount for the CPWD Sector 12 Street Lighting tender?",
+    "doc_id": "nit_cpwd_delhi.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "97,000"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q02",
+    "cat": "id",
+    "question": "What is the exact Tender Reference ID for the UPPWD Noida road resurfacing tender?",
+    "doc_id": "nit_uppwd_noida.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "UPPWD/NOIDA/CD-2/2026/882"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q03",
+    "cat": "table",
+    "question": "What is the bid submission deadline for the Western Railway Borivali Platform Shelter tender?",
+    "doc_id": "nit_railways_wr.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "30-11-2026"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q04",
+    "cat": "table",
+    "question": "Which ISO certification is required for the Indore Smart City CCTV tender?",
+    "doc_id": "nit_smartcity_indore.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "27001"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q05",
+    "cat": "table",
+    "question": "What is the estimated cost put to tender for UPPWD Noida road resurfacing?",
+    "doc_id": "nit_uppwd_noida.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "2,50,00,000"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q06",
+    "cat": "table",
+    "question": "What is the tender processing fee for Indore Smart City CCTV expansion?",
+    "doc_id": "nit_smartcity_indore.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "10,000"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q07",
+    "cat": "table",
+    "question": "What is the completion period for the CPWD New Delhi street lighting work?",
+    "doc_id": "nit_cpwd_delhi.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "6"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q08",
+    "cat": "table",
+    "question": "What is the EMD amount for Western Railway tender WR/BCT/ENG/2026/319?",
+    "doc_id": "nit_railways_wr.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "2,20,000"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q09",
+    "cat": "table",
+    "question": "What is the minimum annual turnover required in nit_uppwd_noida.pdf?",
+    "doc_id": "nit_uppwd_noida.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "1.5"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q10",
+    "cat": "id",
+    "question": "What is the Tender Reference ID of the Indore Smart City CCTV project?",
+    "doc_id": "nit_smartcity_indore.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "ISCDL/IT/2026-27/071"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q11",
+    "cat": "scanned",
+    "question": "What is the EMD amount for the West Bengal Housing Directorate electrical rewiring tender?",
+    "doc_id": "nit_wbhd_scan.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "10,400"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q12",
+    "cat": "scanned",
+    "question": "What is the completion period for the West Bengal Housing Directorate staff quarters rewiring?",
+    "doc_id": "nit_wbhd_scan.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "45"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q13",
+    "cat": "scanned",
+    "question": "What is the Tender Reference ID for the AIIMS Bhopal ultrasound tender?",
+    "doc_id": "nit_aiims_scan.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "AIIMS/BPL/MED/2026/554"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q14",
+    "cat": "scanned",
+    "question": "What is the bid submission deadline for AIIMS Bhopal portable ultrasound units?",
+    "doc_id": "nit_aiims_scan.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "05-03-2027"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q15",
+    "cat": "scanned",
+    "question": "What is the estimated cost of the AIIMS Bhopal portable ultrasound tender?",
+    "doc_id": "nit_aiims_scan.pdf",
+    "page_num": 1,
+    "expected_keywords": [
+      "1,85,00,000"
+    ],
+    "unanswerable": false
+  },
+  {
+    "id": "Q16",
+    "cat": "unanswerable",
+    "question": "What is the liquidated damages penalty percentage per week in the CPWD Sector 12 tender?",
+    "doc_id": null,
+    "page_num": null,
+    "expected_keywords": [],
+    "unanswerable": true
+  },
+  {
+    "id": "Q17",
+    "cat": "unanswerable",
+    "question": "What is the bank IFSC code for submitting EMD in the AIIMS Bhopal tender?",
+    "doc_id": null,
+    "page_num": null,
+    "expected_keywords": [],
+    "unanswerable": true
+  },
+  {
+    "id": "Q18",
+    "cat": "unanswerable",
+    "question": "Who is the Chief Engineer's contact phone number for the UPPWD Noida tender?",
+    "doc_id": null,
+    "page_num": null,
+    "expected_keywords": [],
+    "unanswerable": true
+  },
+  {
+    "id": "Q19",
+    "cat": "unanswerable",
+    "question": "What is the GST percentage applicable to the Western Railway Borivali shelter tender?",
+    "doc_id": null,
+    "page_num": null,
+    "expected_keywords": [],
+    "unanswerable": true
+  },
+  {
+    "id": "Q20",
+    "cat": "unanswerable",
+    "question": "Does the Indore Smart City CCTV tender mention a pre-bid meeting venue address?",
+    "doc_id": null,
+    "page_num": null,
+    "expected_keywords": [],
+    "unanswerable": true
+  }
+]
